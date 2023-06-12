@@ -8,7 +8,7 @@ Second approach with 3D triangle approach and fixed bugs in various lights
 
 ![image](https://github.com/jsilvcast/simpleraytracing/assets/47562043/03f5b2a0-a503-4422-a363-daf3ba4c5bae)
 
-Third approach with cenital view
+Third approach with zenithal view
 
 ![image](https://github.com/jsilvcast/simpleraytracing/assets/47562043/85bbaff4-0fbb-4d50-b824-a6cb3265a2db)
 
